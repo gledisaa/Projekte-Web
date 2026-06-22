@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Oswald" , sans-serif;
+}
+
+header{
+    padding: 5px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    font-weight: 600;
+}
+
+nav{
+    width: 30%;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+.hero{
+    height: 98vh;
+    background-image: url(images/slider-home-1.jpg);
+    background-size: cover;
+    background-position: center;
+    padding-top: 450px;
+    padding-left: 250px;
+    color: white;
+}
+.hero h1{
+    font-size: 90px;
+}
+.hero p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: 600;
+}
+.hero div{
+    width: 10%;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin-left: 500px;
+}
+.hero button{
+    padding: 5px;
+    border-radius: 50%;
+    border: none;
+}
+.comuniteti{
+    padding: 100px 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-bottom: 0px;
+}
+.comuniteti table img{
+    width: 300px;
+    height: 300px;
+}
+.comuniteti h3{
+    font-size: 15px;
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 20px;
+    color: #A32829;
+}
+
+.comuniteti h4{
+    font-size: 30px;
+    color: #3b3b3b;
+    margin-bottom: 40px;
+}
+
+.comuniteti span{
+    font-size: 50px;
+    color: #A32829;
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-right: 10px;
+}
+.comuniteti h2{
+    color: #1a1919;
+    font-size: 20px;
+}
+.comuniteti p{
+    color: #666666;
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px 20px;
+}
+
+.crunchy{
+    height: 450px;
+    background-image: url(images/asset\ 28.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+
+.pune{
+    padding: 100px 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    padding-bottom: 0px;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin-bottom: 50px;
+}
+
+#provo{
+    position: relative;
+    top: -300px;
+    left: 50px;
+    color: white;
+    font-size: 30px;
+}
+footer{
+    background-image: url(images/mch_footer.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 100px 250px ;
+}
+.harta{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+.harta div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.harta span{
+    margin-top: 15px;
+}

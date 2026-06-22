@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Instagram</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg">
+        <div class="rreshti1">
+        <div>
+            <div class="pfp"></div>
+            <p>Dddisaster <br>
+            <i>Fakulteti i shkaterrimit te nervave</i></p>
+        </div>
+
+        <span><i class="fa-solid fa-ellipsis"></i></span>
+        </div>
+
+        <div class="post">
+        </div>
+
+        <div class="icons">
+            <span>
+            <i class="fa-solid fa-heart" id="likes" onclick="like()"></i>
+            <i class="fa-regular fa-comment-dots" onclick="komento()"></i>
+            <i class="fa-regular fa-paper-plane"></i>
+            </span>
+            <i class="fa-solid fa-bookmark" id="bookmark" onclick="save()"></i>
+        </div>
+        
+        <div class="likes"> <span id="nrLikes">551</span>k likes</div>
+        <div class="comment">
+            <input type="text" placeholder="add a comment..." id="komenti"> <button onclick="postoje()"> Post </button>
+        </div>
+        <div class="komentet">
+        </div>
+        <div class="description">
+           <p>Dddisaster</p> mbarun hallet
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

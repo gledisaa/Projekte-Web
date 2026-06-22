@@ -1,0 +1,333 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: kanit;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 75px;
+    background-color: transparent;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+header nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 48%;
+}
+header nav a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+}
+nav a:hover{
+    color: goldenrod;
+}
+header nav img{
+    width: 20px;
+}
+
+.hero{
+    width: 100%;
+    background-image: url('images/asset\ 37.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 550px;
+    color: white;
+    text-align: center;
+    padding-top: 250px;
+    padding-left: 620px;
+}
+.hero h1{
+    font-size: 37px;
+    padding: 0px 100px;
+    width: 450px;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.505);
+    animation: shkrimi 5s linear infinite;
+}
+
+@keyframes shkrimi{
+    33%{
+        letter-spacing: 9px;
+    }
+    66%{
+        letter-spacing: 18px;
+    }
+}
+
+.miu{
+    width: 30px;
+    height: 40px;
+    border: 2px solid white;
+    border-radius: 20px;
+    position: relative;
+    left: 20%;
+    top: 100px;
+    z-index: 100;
+}
+.miu div{
+    position: relative;
+    background-color: white;
+    width: 5px;
+    height: 5px;
+    left: 40%;
+    top: 2px;
+    animation: leviz 2s linear infinite;
+    border-radius: 50%;
+}
+@keyframes leviz{
+    from{
+        top: 0;
+    }
+    to{
+        top: 20px;
+    }
+}
+.rrethNesh{
+    display: flex;
+    width: 100%;
+    padding: 100px 60px;
+}
+.rrethNesh div{
+    width: 50%;
+    padding-right: 10%;
+    background-image: url('images/asset\ 39.png');
+    background-size: contain;
+    background-position: center;
+}
+.rrethNesh div span{
+    font-size: 22px;
+    font-weight: 600;
+    color: rgb(83, 72, 62);
+}
+.rrethNesh div h1{
+    font-size: 50px;
+    margin-bottom: 25px;
+}
+.rrethNesh div p{
+    font-size: 22px;
+}
+.rrethNesh table{
+    width: 50%;
+}
+.rrethNesh table td{
+    padding-right: 30px ;
+    padding-bottom:50px ;
+}
+.rrethNesh table img{
+    width: 60px;
+    margin-left: 15px;
+}
+.rrethNesh table h2{
+    font-size: 20px;
+    margin: 10px 0px;
+}
+.rrethNesh table p{
+    font-size: 12px;
+}
+.bashkpunetoret{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 100px 50px;
+}
+
+.klientet{
+    background-image: url('images/asset\ 40.jpeg');
+    background-size: cover;
+    height: 300px;
+    background-position: center;
+    padding: 50px 10px;
+    width: 50%;
+    line-height: 40px;
+}
+.klientet h3{
+    font-size: 40px;
+    color: rgb(192, 0, 0);
+    font-weight: 600;
+    padding-bottom: 30px;
+}
+.klientet span{
+    font-size: 110px;
+    font-weight: 600;
+    color: rgb(192, 0, 0);
+}
+.klientet p{
+    font-size: 55px;
+    font-weight: 600;
+    color: rgb(83, 72, 62);
+}
+.text{
+    width: 50%;
+    padding: 50px 20px;
+}
+.text h3{
+    font-size: 55px;
+}
+.text button{
+    padding: 10px 30px;
+    font-weight: 600;
+    margin-top: 40px;
+    font-size: 15px;
+    margin-right: 20px;
+    color: white;
+    background-color: rgb(21, 21, 21);
+    border: none;
+}
+#kaf{
+    background-color: rgb(83, 72, 62);
+}
+.porosit{
+    margin: 50px;
+    background-color: rgb(241, 241, 241);
+    display: flex;
+    padding: 30px;
+}
+.porosit .text{
+    text-align: center;
+    width: 50%;
+    padding-top: 80px;
+    background-image: url('images/asset\ 42.png');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+.porosit .text p{
+    margin-top: 40px;
+    font-size: 15px;
+}
+.porosit .text h4{
+    margin-top: 10px;
+    font-weight: 500;
+}
+.porosit img{
+    width: 50%;
+}
+.artikujt{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 50px;
+}
+.artikujt .text{
+    width: 400px;
+    height: 250px;
+    background-image: url('images/blog.png');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    line-height: 35px;
+}
+.artikujt .text p{
+    padding-top:  20px;
+    padding-bottom: 0;
+    font-weight: 600;
+    font-size: 25px;
+    color: rgb(83, 72, 62);
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.container div{
+    width: 32%;
+    height: 340px;
+}
+.container div h4{
+    font-size: 30px;
+    color: rgb(83, 72, 62);
+}
+.container div h4{
+    font-size: 33px;
+    color: rgb(83, 72, 62);
+}
+.container div p{
+    font-size: 16px;
+    padding-top: 5px;
+}
+.container div span{
+    display: flex;
+    margin-top: 10px;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background-color: rgb(226, 226, 226);
+    padding: 5px 15px;
+}
+.container div span h4{
+    font-size: 45px;
+    color: rgb(83, 72, 62);
+}
+.container div span p{
+    padding-right: 60%;
+}
+.artikujt button{
+    background-color: white;
+    color: rgb(83, 72, 62);
+    border: 1px solid rgb(83, 72, 62);
+    padding: 5px 25px;
+    font-weight: 600;
+}
+.socials{
+    display: flex;
+    font-size: 30px;
+    padding: 15px 35px;
+}
+footer .credits{
+    text-align: center;
+    font-size: 13px;
+    padding: 20px;
+    color: white;
+    background-color: rgb(19, 19, 19);
+}
+.credits span{
+    color: rgb(83, 72, 62);
+}
+
+footer .contain{
+    padding: 50px 0px;   
+    background-color: rgb(32, 32, 32) ;
+}
+
+footer table td{
+    width: 33%;
+    text-align: center;
+    padding: 50px;
+    padding-top: 60px;
+}
+
+footer td p{
+    margin-top: 20px;
+    color: rgb(154, 143, 131);
+    padding: 5px;
+}
+footer table h4{
+    font-size: 30px;
+    color: rgb(83, 72, 62);
+    padding-bottom: 100px;
+    text-align: left;
+}
+footer td div{
+    display: flex;
+    justify-content: space-between;
+}
+footer ul{
+    list-style: none;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: left;
+}

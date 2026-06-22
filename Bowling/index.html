@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Bowling</title>
+    <link rel="icon" href="images/white.svg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body{
+            background-color: black;
+            color: white;
+        }
+        header{
+            position: absolute;
+            width: 100%;
+            padding: 20px 100px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 25px;
+            z-index: 100;
+        }
+       #bg{
+        position:relative;
+        }
+        #bg div{
+            background-color: rgba(0, 0, 0, 0.8);
+            position:absolute;
+            top:0px;
+            left:0px;
+            padding: 390px;
+            text-align: center;
+            width: 100%;
+            height:100%
+
+        }
+        #bg table{
+            width:800px;
+            border-spacing: 30px;
+        }
+        h1{
+            font-size: 60px;
+        }
+        span{
+            color:#FF0080;
+            font-size: 16px;
+            text-transform: uppercase;
+        }
+        button{
+            background-color:#FF0080;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+        }
+        #food{
+            width: 90%;
+            border-spacing: 20px;
+            margin: 20px 80px;
+            padding-left: 20px;
+        }
+        #food td{
+            height: 450px;
+            width:24%;
+            background-size: cover;
+            text-align: left;
+        }
+        #contact{
+            text-align: center;
+            padding: 200px;
+
+        } 
+        #contact h4{
+            font-size: 70px;
+            color: white;
+            margin-bottom: 20px;
+        }
+        #contact button{
+            background-color: white;
+            color: black;
+            border-radius: 50%;
+            padding: 25px;
+        }
+        footer{
+            text-align: center;
+            padding: 100px;  
+        }
+        footer *{
+            margin-bottom: 20px;
+        }
+        
+    </style>
+
+</head>
+<body>   
+    
+    <header>
+        <img src="images/white.svg" width="150px">
+        <i class="fa-solid fa-bars"></i>
+    </header>
+
+    <div id="bg">
+        <video src="images/video.mp4" muted autoplay loop;width="100%"></video>
+        <div>
+            <h1><span>
+                    BO -BOWLING TIRANA
+                </span>
+                <br>
+                OPENING HOURS
+            </h1>
+            <table>
+                <tr>
+                    <td>
+                        <h2>10:00 AM – 00:00 PM</h2>
+                        <br>
+                        <span>Mon – FRI</span>
+                    </td>
+                    <td>
+                        <h2>10:00 AM – 00:00 PM</h2>
+                        <br>
+                        <span>SATURDAY</span>
+
+                    </td>
+                    <td>
+                        <h2>
+                            10:00 AM – 00:00 PM
+                        </h2>
+                        <br>
+                        <span>SUNDAY</span>
+                    </td>
+                </tr>
+            </table>
+            <button><i class="fa-solid fa-arrow-right"></i>BOOK NOW</button>
+        </div>
+    </div>
+    <br>
+    <br>
+    <h3 style="font-size: 70px; text-align: center; text-shadow: 5px 6px 2px #FF0080; color:black">KARAOKE BOX BILLIARDS PING PONG</h3>
+    <table id="food">
+        <tr>
+            <td style="background-image: url(images/pizza.jpg);">
+                <h4>FOOD</h4>
+            </td>
+            <td style="background-image: url(images/sd.jpg);">
+                <h4>DRINKS</h4>
+            </td>
+            <td  style="background-image: url(images/bowl.jpg);">
+                <h4>BOWLING</h4>
+            </td>
+            <td style="background-image: url(images/karaoke.jpg);">
+                <h4>KARAOKE BOX</h4>
+            </td>
+        </tr>
+        <tr>
+            <td style="background-image: url(images/biliard.jpg);">
+                <h4>BILLIARDS</h4>
+            </td>
+            <td style="background-image: url(images/dart.jpg);">
+                <h4>DARTS</h4>
+            </td>
+            <td style="background-image: url(images/pingpong.jpg);">
+                <h4>PING PONG</h4>
+            </td>
+            <td style="background-image: url(images/bo_bo.jpg);">
+                <h4>VOUCHERS</h4>
+            </td>
+        </tr>
+    </table>
+    <div id="contact">
+        <span> CONTACT WITH US</span>
+        <h4>FIND US ON SOCIAL MEDIA</h4>
+        <button><i class="fa-brands fa-facebook"></i></button>
+        <button><i class="fa-brands fa-instagram"></i></button>
+        <br>
+        <br>
+        <br>
+        <span>RESERVE A LANE</span>
+        <h4>YOU'RE STILL HERE</h4>
+        <button>BOOK NOW</button>
+    </div>
+    <div id="contact">
+        <button><i class="fa-solid fa-mobile-button"></i></button>
+        <button><i class="fa-solid fa-location-dot"></i></button>
+    </div>
+    <footer>
+        <span>JOIN OUR MAILING LIST</span>
+        <h5>Eat, Drink, Bowl & Sing</h5>
+        <input style="padding: 12px;" type="email" placeholder="your email address">
+        <button>Sign Up</button>
+        <br>
+        <input type="checkbox"><p>I have agree to the the terms & conditions</p>
+
+        <hr>
+        <p>2025 © BO Bowling. All rights reserved.</p>
+        <p>Made with  by Reakton.com</p>
+        <span>
+            <button><i class="fa-brands fa-facebook"></i></button>
+            <button><i class="fa-brands fa-instagram"></i></button>
+        </span>
+
+    </footer>
+</div>
+</body>
+</html>

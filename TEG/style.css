@@ -1,0 +1,123 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    background-color: white;
+}
+header div{
+    display: flex;
+    align-items: center;
+    width: 130px;
+    justify-content: space-between;
+}
+#bars{
+    font-size: 28px;
+}
+
+
+
+.slide{
+    margin-top: 70px;
+    width: 100%;
+    display: flex;
+}
+.slide > div{
+    width: 50%;
+    height: 86vh;
+}
+
+.slide div h2{
+    position:relative;
+    top: 89%;
+    right: -50%;
+    color: white;
+    font-size: 30px;
+}
+
+.slide div:hover{
+    cursor: pointer;
+    background-size: 110%;
+}
+.f1{
+    background-image: url('images/f1.png');
+    background-position: center;
+    background-size: cover;
+}
+.slide .f1 h2{
+    top: 94%;
+    right: -50%;
+}
+.f2 > div {
+    width: 100%;
+    height: 43vh;
+}
+.f3{
+    background-image: url('images/f3.png');
+    background-position: center;
+    background-size: cover;
+}
+.slide .f3 h2{
+    top: 87%;
+    right: -70%;
+}
+.f4{
+    display: flex;
+}
+.f4 > div{
+    width: 50%;
+    height: 43vh;
+}
+.f5{
+    background-image: url('images/f5.png');
+    background-position: center;
+    background-size: cover;
+}
+.f6{
+    background-image: url('images/f6.png');
+    background-position: top;
+    background-size: cover;
+}
+
+
+
+.fsheht{
+    background-color: rgb(217, 220, 223);
+    text-align: center;
+    width: 100%;
+    height: 100vh;
+    padding: 100px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    transform: translateX(-100%);
+}
+.fsheht ul{
+    list-style-type: none;
+}
+.fsheht ul li {
+    font-size: 50px;
+    color: rgb(34, 32, 32);
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+ul li i{
+    font-size: 40px;
+}
+ul li:hover{
+    text-decoration: underline;
+}
+
+.aktiv{
+    transform: translateX(0);
+}

@@ -1,0 +1,166 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #004C51;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 7px 55px;
+    background-color: #efefef;
+    top: 0;
+    left: 0;
+    width: 100%;
+    position: fixed;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 69%;
+
+}
+
+header a {
+    letter-spacing: 2px;
+    text-decoration: none;
+    font-size: 13px;
+
+}
+
+.firstImage {
+    background-image: url(images/destinaton/asset\ 9.jpeg);
+    height: 800px;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    position: relative;
+    top: 114px;
+    left: 0;
+}
+.firstImage div{
+    background-color: rgba(255, 255, 255, 0.699);
+    padding: 50px;
+    margin-left: 5%;
+    position: relative;
+    width: 27%;
+    top: 200px;
+}
+.firstImage div p{
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.about {
+    text-align: center;
+    color: #004C51;
+    padding: 150px 200px;
+}
+
+.about h1 {
+    margin-bottom: 20px;
+    font-weight: 500;
+    font-size: 40px;
+}
+
+.about p {
+    margin-bottom: 20px;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.about a,
+.unique a {
+    letter-spacing: 2px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+    display: block;
+    text-align: center;
+}
+
+.unique {
+    background-image: url('images/destinaton/asset\ 11.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+
+.tekst {
+    width: 40%;
+    background-color: rgba(255, 255, 255, 0.699);
+    padding: 150px 60px;
+    margin-left: 60%;
+}
+
+.tekst h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.aboutGreen{
+    background-image: url('images/destinaton/asset\ 10.jpeg');
+    margin: 30px 0;
+}
+
+.aboutGreen .tekst{
+    margin-left: 0px;
+}
+
+.butrint{
+    background-image: url('images/destinaton/asset\ 12.jpeg');
+}
+.investor{
+    margin-top: 0;
+    padding-top: 0;
+    margin-bottom: 0;
+}
+
+footer{
+    background-color: #efefef;
+}
+footer div:first-of-type{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 70px;
+}
+footer a{
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+}
+ul {
+    list-style: none;
+}
+
+.policy p{
+    text-align: center;
+    padding-bottom: 30px;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.butonat{
+    position: fixed;
+    z-index: 100;
+    top: 350px;
+    right: 0;
+}
+.butonat button{
+    width: 130px;
+    background-color: #efefef;
+    font-size: 14px;
+    padding: 7px 10px;
+    margin-bottom: 5px;
+    border: border 1px #004C51;
+    border-right: none;
+    display: block;
+}
+.contact{
+    border: none;
+}

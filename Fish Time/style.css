@@ -1,0 +1,166 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: raleway;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 280px;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: transparent;
+}
+header nav{
+    width: 60%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header a{
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+}
+header a img{
+    width: 20px;
+}
+.hero{
+    width: 100%;    
+    
+}
+.hero video{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    object-position: center;
+}
+.black{
+    color: white;
+    background-color: #17171D;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 280px;
+}
+.black div{
+    width: 50%;
+}
+.black img{
+    width: 470px;
+    margin: 0 40px;
+    margin-bottom: 60px;
+}
+.text{
+    padding-right: 100px;
+}
+.text h1{
+    font-size: 50px;
+}
+.text h1 span{
+    color:rgb(255, 69, 36);
+}
+.text p{
+    font-size: 13px;
+    margin: 50px 0px;
+    line-height: 20px;
+}
+.bKuq{
+    color: white;
+    background-color: rgb(255, 69, 36);
+    border: none;
+    font-weight: 600;
+    padding: 15px 15px;
+}
+.eBardhe{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 280px;
+    background-color: antiquewhite;
+}
+.eBardhe div{
+    width: 50%;
+}
+
+.eBardhe img{
+    width: 420px;
+}
+.menu{
+    padding-top: 40px;
+}
+.menu table img{
+    width: 50px;
+    margin: 0;
+}
+.menu table{
+    width: 550px;
+    font-size: 20px;
+}
+.menu td div{
+    display: flex;
+    align-items: center;
+    padding: 20px 0px;
+    width: 200px;
+    gap: 20px;
+}
+.imazhet{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-left: 40px;
+}
+.menu td{
+    width: 50%;
+}
+.black2{
+    background-color: #17171D;
+    padding: 50px 280px;
+}
+.black2 h1{
+    color: white;
+}
+.black2 img{
+    width: 900px;
+    margin-top: 50px;
+}
+.fund{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+footer{
+    padding: 100px 280px;
+    background-color: antiquewhite;
+}
+footer h1{
+    font-size: 50px;
+}
+footer p{
+    font-size: 13px;
+    line-height: 20px;
+    margin: 30px 0;
+    padding-right: 500px;
+}
+footer h3{
+    color: rgb(255, 69, 36);
+    font-size: 30px;
+}
+.chat{
+    background-color: white;
+    padding: 15px;
+    border: 15px solid green;
+    border-radius: 50%;
+    position: fixed;
+    color: green;
+    font-size: 20px;
+    bottom: 10px;
+    right: 10px;
+}

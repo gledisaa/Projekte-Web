@@ -1,0 +1,26 @@
+header{
+    background-color: black;
+    position: fixed;
+}
+
+.about{
+    background-color: black;
+    color: white;
+    padding: 80px 280px;
+    padding-top: 250px;
+    font-size: 30px;
+}
+.experience{
+    display: flex;
+    align-items: center;
+    padding: 100px 280px;
+    background-color: antiquewhite;
+}
+.experience h2{
+    font-size: 55px;
+    color: rgb(255, 83, 53);
+    margin-left: 50px;
+}
+.experience span{
+    color: black;
+}

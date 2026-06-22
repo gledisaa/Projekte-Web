@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vintage Restaurant</title>
+    <link rel="icon" href="Images/logo.png">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            color:rgb(255, 255, 255);
+        }
+        body{
+            background-color: rgb(223, 157, 70);
+        }
+        header{
+            padding: 20px 200px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        header a{
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 19px;
+        }
+        
+        #menu {
+            padding: 100px;  
+        }
+        #menu h1{
+            margin-bottom: 30px;
+            text-decoration: underline;
+            text-underline-offset: 15px;
+        }
+        #menu table{
+            width: 100%;
+            border-spacing: 30px;
+            text-align: center;
+        }
+        #menu table td{
+            width: 50%;
+            padding: 200px;
+            background-size: cover;
+        }
+        #galeri{
+            padding: 50px 100px 100px 50px;
+
+        }
+        #galeri h3{
+            font-size: 32px;
+            margin-bottom: 30px;
+            text-decoration: underline;
+            text-underline-offset: 15px;
+        }
+        #rezervime{
+            text-align: center;
+
+        }
+        #rezervime h3{
+            font-size: 32px;
+            margin-bottom: 30px;
+            text-decoration: underline;
+            text-underline-offset: 15px; 
+        }
+        input{
+            color: rgb(6, 6, 37);
+            padding: 10px;
+            font-size: 20px;
+        }
+        button{
+            background-color: rgb(6, 6, 37);
+            color: rgb(255, 255, 255);
+            padding: 10px;
+            font-size: 20px;
+        }
+        form{
+            padding: 30px;
+        }
+        #contact{
+            border: 6px solid white;
+            padding: 50px 180px;
+        }
+        ul{
+            list-style: none;
+            font-size: 25px;
+        }
+        ul li{
+            margin-bottom: 20px;
+        }
+        #contact h4{
+            font-size: 25px;
+            margin-bottom: 30px;
+            text-decoration: underline;
+            text-underline-offset: 15px; 
+        }
+        footer{
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>   
+    <header>
+        <img src="Images/logo.png" alt="" width="140px">
+        <a href="Index.html">HOME</a>
+        <a href="#menu">MENU</a>
+        <a href="#galeri">GALERI</a>
+        <a href="#rezervime">REZERVIME</a>
+        <a href="#contact">KONTAKTI</a>
+    </header>
+
+    <video src="Images/video.mp4" autoplay muted loop width="100%"></video>
+
+    <div id="menu">
+        <h1>MENU</h1>
+        <table>
+            <tr>
+                <td style="background-image: url(Images/img7.jpg);">
+                    <h2>RESTURANT</h2>
+                </td>
+                <td style="background-image: url(Images/img8.jpg);">
+                    <h2>BAR</h2>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div id="galeri">
+        <h3>GALERI</h3>
+        <img src="Images/img1.jpg"width="30%" height="350">
+        <img src="Images/img2.jpg"width="30%" height="350">
+        <img src="Images/img3.jpg"width="30%" height="350">
+        <img src="Images/img4.jpg"width="30%" height="350">
+        <img src="Images/img5.jpg"width="30%" height="350">
+        <img src="Images/img6.jpg"width="30%" height="350">
+    </div>
+
+    <div id="rezervime">
+        <h3>REZERVIME</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero quam ad voluptatibus laboriosam animi mollitia odit aspernatur fugiat, dolore in, tenetur, vel necessitatibus accusantium explicabo harum blanditiis similique consequatur beatae!</p>
+        <br>
+        <form action="#">
+            <input type="text" placeholder="Emri">
+            <input type="date">
+            <input type="email" placeholder="Email">
+            <button type="submit">Rezervo</button>
+        </form>
+    </div>
+
+    <div id="contact">
+        <h4>NA KONTAKTONI</h4>
+        <ul>
+            <li> <img src="Images/logo.png" width="200px"></li>
+            <li> Tel: +355 69 555 5555</li>
+            <li> Email: vintageRestaurant@gmail.com</li>
+            <li> Adresa: 21 Dhjetori</li>
+        </ul>
+    </div>
+    <footer>
+        <p>Copyright 2006 @g.plaku</p>
+    </footer>
+</body>
+</html>
